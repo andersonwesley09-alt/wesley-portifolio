@@ -68,6 +68,40 @@
           "alt": "Administração: manutenção e segurança"
         }
       ]
+    },
+    {
+      "slug": "nfd-control",
+      "kicker": "Gestão documental",
+      "type": "Sistema Web · Node.js",
+      "title": "NFD Control",
+      "description": "Sistema para gerenciar notas fiscais de devolução (NFD), baixa (NFB) e bonificações (BF), com conciliação documental e saldos por fornecedor.",
+      "details": "Aplicação operacional em Node.js e SQLite, com cadastro de fornecedores, importação de planilhas Excel, vinculação de documentos, extratos, auditoria e backups. O link apresenta uma vitrine demonstrativa com dados fictícios; o sistema completo requer servidor próprio.",
+      "points": [
+        "Cadastro e gestão de fornecedores",
+        "Registro de NFDs, NFBs e bonificações",
+        "Importação e conferência de planilhas Excel",
+        "Conciliação de documentos e acompanhamento de saldos",
+        "Extratos, auditoria e backups"
+      ],
+      "tech": [
+        "Node.js",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "SQLite",
+        "Excel"
+      ],
+      "image": "assets/nfd-control-capa.png",
+      "image_alt": "Ilustração do painel do NFD Control, com indicadores demonstrativos",
+      "published": true,
+      "featured": false,
+      "gallery": [
+        {
+          "image": "assets/nfd-control-capa.png",
+          "alt": "Capa ilustrativa do NFD Control"
+        }
+      ],
+      "link": "https://andersonwesley09-alt.github.io/Gestor-de-NFDs/"
     }
   ]
 }
