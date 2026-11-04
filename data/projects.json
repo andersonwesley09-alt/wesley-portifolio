@@ -20,7 +20,7 @@
         "Node.js",
         "PostgreSQL"
       ],
-      "preview_html": "<div class=\"mock-dashboard project-preview-dashboard\"><div class=\"mock-sidebar\"></div><div class=\"mock-main\"><div class=\"mock-title\"></div><div class=\"mock-cards\"><span></span><span></span><span></span></div><div class=\"mock-chart\"></div></div></div>",
+      "image": "assets/controle-avarias.png", "image_alt": "Dashboard do Controle de Avarias",
       "published": true,
       "featured": true,
       "gallery": [],
