@@ -1,0 +1,21 @@
+ATUALIZAÇÃO DO PORTFÓLIO — JORNADA+ (V5.0.8)
+
+Este ZIP contém somente os arquivos que devem ser enviados ao repositório wesley-portfolio:
+
+- data/projects.json (mantém os 3 projetos anteriores e adiciona Jornada+)
+- assets/jornada-plus-capa.webp (capa enquadrada a partir do print enviado)
+- assets/jornada-plus-tela-principal.webp (captura da tela principal)
+
+PASSOS:
+1. Extraia o ZIP.
+2. Abra github.com/andersonwesley09-alt/wesley-portfolio (NÃO o repositório jornada-plus).
+3. Clique em Add file > Upload files, arraste as pastas data e assets com os arquivos internos.
+4. Confirme que as rotas permanecem data/projects.json e assets/*.webp.
+5. Faça o commit na branch main.
+6. Após a publicação, teste a página de projetos, a página de detalhes e o botão Acessar projeto.
+
+NOTAS:
+- O print foi reutilizado, sem criar telas fictícias.
+- A galeria possui somente uma captura até que outras imagens reais sejam enviadas.
+- Nenhum arquivo do aplicativo Jornada+ é modificado por esta atualização.
+- A atualização toma por base o catálogo V5.0.6 fornecido anteriormente, com 3 projetos. Se o seu projects.json atual tiver alterações posteriores, faça uma comparação antes de substituí-lo.

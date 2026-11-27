@@ -20,7 +20,7 @@
         "Node.js",
         "PostgreSQL"
       ],
-      "image": "assets/controle-avarias.png", "image_alt": "Dashboard do Controle de Avarias",
+      "preview_html": "<div class=\"mock-dashboard project-preview-dashboard\"><div class=\"mock-sidebar\"></div><div class=\"mock-main\"><div class=\"mock-title\"></div><div class=\"mock-cards\"><span></span><span></span><span></span></div><div class=\"mock-chart\"></div></div></div>",
       "published": true,
       "featured": true,
       "gallery": [],
@@ -102,6 +102,39 @@
         }
       ],
       "link": "https://andersonwesley09-alt.github.io/Gestor-de-NFDs/"
+    },
+    {
+      "slug": "jornada-plus",
+      "kicker": "Gestão de jornada",
+      "type": "Sistema Web",
+      "title": "Jornada+",
+      "description": "Aplicação web para registrar ponto, acompanhar marcações e consultar banco de horas, calendário, histórico e relatórios.",
+      "details": "O Jornada+ reúne o registro de ponto e o acompanhamento da jornada em uma interface adaptada ao navegador e ao celular. A tela principal oferece marcação do horário atual, opção de foto e registro manual; o menu apresenta banco de horas, calendário, histórico, relatórios e perfil.",
+      "points": [
+        "Registro do horário atual com um toque",
+        "Registro com foto opcional",
+        "Informação manual dos horários",
+        "Visualização das marcações do dia",
+        "Acesso a banco de horas e calendário",
+        "Histórico, relatórios e perfil do usuário"
+      ],
+      "tech": [
+        "Aplicação Web",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "image": "assets/jornada-plus-capa.webp",
+      "image_alt": "Tela Meu ponto do Jornada+ V5.2",
+      "published": true,
+      "featured": false,
+      "gallery": [
+        {
+          "image": "assets/jornada-plus-tela-principal.webp",
+          "alt": "Captura da tela principal Meu ponto do Jornada+ V5.2"
+        }
+      ],
+      "link": "https://andersonwesley09-alt.github.io/jornada-plus/"
     }
   ]
 }
