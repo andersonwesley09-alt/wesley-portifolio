@@ -20,11 +20,17 @@
         "Node.js",
         "PostgreSQL"
       ],
-      "preview_html": "<div class=\"mock-dashboard project-preview-dashboard\"><div class=\"mock-sidebar\"></div><div class=\"mock-main\"><div class=\"mock-title\"></div><div class=\"mock-cards\"><span></span><span></span><span></span></div><div class=\"mock-chart\"></div></div></div>",
       "published": true,
       "featured": true,
-      "gallery": [],
-      "link": "https://andersonwesley09-alt.github.io/controle-de-avarias-web/"
+      "gallery": [
+        {
+          "image": "assets/controle-avarias-capa.png",
+          "alt": "Tela de acesso do Controle de Avarias"
+        }
+      ],
+      "link": "https://andersonwesley09-alt.github.io/controle-de-avarias-web/",
+      "image": "assets/controle-avarias-capa.png",
+      "image_alt": "Tela de acesso do sistema Controle de Avarias"
     },
     {
       "slug": "controle-de-trocas",
